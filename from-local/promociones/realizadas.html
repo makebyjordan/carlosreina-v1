@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/assets/img/logo-carlos-reina.png" />
+  <title>Promociones realizadas | Carlos Reina</title>
+  <meta name="description" content="Promociones finalizadas que acreditan trayectoria y conocimiento del proceso inmobiliario completo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="../index.html">Carlos Reina</a>
+      <button class="nav__toggle" type="button">Menu</button>
+      <nav class="nav__links">
+        <a href="../index.html">Inicio</a>
+        <a href="../servicios.html">Servicios</a>
+        <a href="index.html">Promociones</a>
+        <a href="../oportunidades.html">Oportunidades</a>
+        <a href="../inversion.html">Inversión</a>
+        <a href="../sobre-mi.html">Sobre mí</a>
+        <a class="btn btn--gold" href="../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--video hero--simple hero--full">
+      <video class="hero__video" autoplay muted loop playsinline poster="../assets/img/placeholder-1.svg">
+        <source src="../assets/video/hero-realizadas.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__grid hero__content">
+        <div class="hero__card">
+          <p class="eyebrow">Inicio / Promociones / Realizadas</p>
+          <h1 class="gold-text">Promociones realizadas</h1>
+          <p>Promociones finalizadas que acreditan trayectoria y conocimiento del proceso inmobiliario completo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--3" id="lista-realizadas"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3 class="gold-text">Carlos Reina</h3>
+        <p>Promoción y servicios inmobiliarios con visión de mercado.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Navegación</p>
+        <a href="../servicios.html">Servicios inmobiliarios</a><br />
+        <a href="index.html">Promociones</a><br />
+        <a href="../oportunidades.html">Oportunidades</a><br />
+        <a href="../sobre-mi.html">Sobre mí</a>
+      </div>
+      <div>
+        <p class="eyebrow">Legal</p>
+        <a href="../legal/aviso-legal.html">Aviso legal</a><br />
+        <a href="../legal/privacidad.html">Política de privacidad</a><br />
+        <a href="../legal/cookies.html">Política de cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script>
+    renderList({
+      url: "../data/promociones-realizadas.json",
+      containerId: "lista-realizadas"
+    });
+  </script>
+</body>
+</html>

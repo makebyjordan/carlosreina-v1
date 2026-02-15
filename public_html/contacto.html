@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/assets/img/logo-carlos-reina.png" />
+  <title>Contacto | Carlos Reina Asesores</title>
+  <meta name="description" content="Contacto directo con el equipo de Carlos Reina Asesores para servicios, promociones u oportunidades inmobiliarias." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html">
+        <img src="assets/img/logo-carlos-reina.png" alt="Carlos Reina Asesores" />
+        <span class="nav__brand-text gold-text">Carlos Reina Asesores</span>
+      </a>
+      <button class="nav__toggle" type="button">Menu</button>
+      <nav class="nav__links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="promociones/index.html">Promociones</a>
+        <a href="oportunidades.html">Oportunidades</a>
+        <a href="inversion.html">Inversión</a>
+        <a href="sobre-mi.html">Sobre nosotros</a>
+        <a class="btn btn--gold" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--video hero--simple hero--full">
+      <video class="hero__video" autoplay muted loop playsinline poster="assets/img/placeholder-1.svg">
+        <source src="assets/video/contacta-carlos-reina.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__grid hero__content">
+        <div class="hero__card">
+          <p class="eyebrow">Inicio / Contacto</p>
+          <h1 class="gold-text">Hablemos</h1>
+          <p>Si deseas información sobre servicios, promociones u oportunidades, puedes contactar con nuestro equipo directamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid--2">
+        <div class="card card--stamp">
+          <h2 class="gold-text">Formulario</h2>
+          <form class="form" action="mailto:" method="post" enctype="text/plain">
+            <label>
+              Nombre
+              <input type="text" name="nombre" placeholder="Nombre y apellidos" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Tu email" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="mensaje" placeholder="Cuéntanos sobre tu consulta" required></textarea>
+            </label>
+            <button class="btn btn--gold" type="submit">Enviar</button>
+          </form>
+        </div>
+        <div class="card card--stamp">
+          <h2 class="gold-text">Datos de contacto</h2>
+          <p><strong>Dirección:</strong> Calle Astronomía 1, Torre 2, 8ª Planta, Módulo 2, Sevilla</p>
+          <p><strong>Teléfono:</strong> +34 613 23 70 29</p>
+          <p><em>*Atendemos WhatsApp</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3 class="gold-text">Carlos Reina Asesores</h3>
+        <p>Equipo de promoción y servicios inmobiliarios con visión de mercado.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Navegación</p>
+        <a href="servicios.html">Servicios inmobiliarios</a><br />
+        <a href="promociones/index.html">Promociones</a><br />
+        <a href="oportunidades.html">Oportunidades</a><br />
+        <a href="sobre-mi.html">Sobre nosotros</a>
+      </div>
+      <div>
+        <p class="eyebrow">Legal</p>
+        <a href="legal/aviso-legal.html">Aviso legal</a><br />
+        <a href="legal/privacidad.html">Política de privacidad</a><br />
+        <a href="legal/cookies.html">Política de cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
